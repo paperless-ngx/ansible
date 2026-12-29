@@ -1,3 +1,14 @@
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.**
+>
+> We've decided to retire the Ansible role from the Paperless-ngx organization. The role has fallen behind recent releases, and we believe it would be better maintained as an independent community project.
+>
+> If you're interested in taking over maintenance, please contact us at [hello@paperless-ngx.com](mailto:hello@paperless-ngx.com). We'd be happy to discuss transferring the repository.
+>
+> Thank you to everyone who has maintained and contributed to this project over the years.
+
+
+
 | Status | Event |
 |---|---|
 | [![Code Testing](https://github.com/paperless-ngx/ansible/actions/workflows/code_testing.yml/badge.svg?event=schedule)](https://github.com/paperless-ngx/ansible/actions/workflows/code_testing.yml) | Weekly schedule |
